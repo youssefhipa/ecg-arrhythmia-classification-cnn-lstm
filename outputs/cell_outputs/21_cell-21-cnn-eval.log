@@ -1,0 +1,11 @@
+CNN — Test-Set Performance (held-out 2xx records):
+----------------------------------------
+  accuracy        : 0.8568
+  sensitivity     : 0.0000
+  specificity     : 1.0000
+  precision       : 0.0000
+  f1              : 0.0000
+  auc_roc         : 0.6612
+
+  Training time : 27.3 s
+  Inference time: 10904.1 ms total  (184.6 µs / sample)

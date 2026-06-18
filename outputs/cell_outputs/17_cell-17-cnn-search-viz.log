@@ -1,0 +1,5 @@
+
+CNN Search Results (sorted by Validation F1):
+ n_conv  n_filters  kernel pooling activation optimizer    lr  dropout  l2   val_f1  val_acc  epochs
+      2         24       7     max       relu      adam 0.001     0.20 0.0 0.075889 0.109241       3
+      1         16       5     max       relu      adam 0.001     0.15 0.0 0.000000 0.962819       3

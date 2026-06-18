@@ -1,0 +1,7 @@
+Platform   : Darwin arm64
+TensorFlow : 2.18.1
+NumPy      : 1.26.4
+GPUs found : 1
+  /physical_device:GPU:0  (memory growth enabled)
+Runtime    : GPU-enabled — all tf.keras.Model.fit() calls will use GPU automatically
+Metal pkg  : tensorflow-metal 1.2.0

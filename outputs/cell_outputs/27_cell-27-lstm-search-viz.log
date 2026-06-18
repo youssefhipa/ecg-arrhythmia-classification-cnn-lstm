@@ -1,0 +1,5 @@
+
+LSTM Search Results (sorted by Validation F1):
+ n_lstm  units  bidirectional optimizer    lr  dropout  rec_dropout   val_f1  val_acc  epochs
+      2     32          False      adam 0.001      0.2          0.0 0.090664 0.509265       3
+      1     32          False      adam 0.001      0.2          0.0 0.086737 0.474628       3

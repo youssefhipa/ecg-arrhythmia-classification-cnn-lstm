@@ -1,0 +1,3 @@
+Per-sample inference latency:
+  CNN  : 184.6 µs / sample
+  LSTM : 112.2 µs / sample

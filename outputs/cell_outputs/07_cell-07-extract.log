@@ -1,0 +1,9 @@
+Extracting training/validation windows (1xx records) ...
+  Normal=39,749  Abnormal=1,534  Skipped=6,941
+
+Extracting held-out test windows (2xx records) ...
+  Normal=50,623  Abnormal=8,460  Skipped=5,340
+
+Summary:
+  Train/Val shape : (41283, 1800)   label dist = {0: 39749, 1: 1534}
+  Test shape      : (59083, 1800)   label dist = {0: 50623, 1: 8460}
